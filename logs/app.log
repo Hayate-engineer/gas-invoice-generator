@@ -1,0 +1,78 @@
+2026-03-02 19:54:04,820 INFO start monthly report
+2026-03-02 19:54:04,821 INFO target month=2026-01
+2026-03-02 19:54:04,824 INFO loaded sales_2026_01.csv: ok=3 err=3
+2026-03-02 19:54:04,824 INFO rows in month=3
+2026-03-02 19:54:04,824 INFO report written: output/report_2026-01.csv
+2026-03-02 19:54:04,824 WARNING errors=3 (show first 5)
+2026-03-02 19:54:04,824 WARNING sales_2026_01.csv:5 行目 -> 空の数値 / raw={'date': '2026-01-06', 'store': 'store_b', 'item': 'Orange', 'qty': '', 'price': '200'}
+2026-03-02 19:54:04,824 WARNING sales_2026_01.csv:6 行目 -> 空の数値 / raw={'date': '2026-01-07', 'store': 'store_a', 'item': 'Grape', 'qty': '2', 'price': ''}
+2026-03-02 19:54:04,824 WARNING sales_2026_01.csv:7 行目 -> store が空 / raw={'date': '2026-01-08', 'store': '', 'item': 'Apple', 'qty': '1', 'price': '100'}
+2026-03-02 19:54:04,824 INFO done
+2026-03-02 20:42:57,945 INFO start monthly report
+2026-03-02 20:42:57,945 INFO target month=2026-01
+2026-03-02 20:42:57,949 INFO loaded sales_2026_01.csv: ok=3 err=3
+2026-03-02 20:42:57,949 INFO rows in month=3
+2026-03-02 20:42:57,949 INFO report written: output/report_2026-01.csv
+2026-03-02 20:42:57,950 WARNING errors=3 (show first 5)
+2026-03-02 20:42:57,950 WARNING sales_2026_01.csv:5 行目 -> 空の数値 / raw={'date': '2026-01-06', 'store': 'store_b', 'item': 'Orange', 'qty': '', 'price': '200'}
+2026-03-02 20:42:57,950 WARNING sales_2026_01.csv:6 行目 -> 空の数値 / raw={'date': '2026-01-07', 'store': 'store_a', 'item': 'Grape', 'qty': '2', 'price': ''}
+2026-03-02 20:42:57,950 WARNING sales_2026_01.csv:7 行目 -> store が空 / raw={'date': '2026-01-08', 'store': '', 'item': 'Apple', 'qty': '1', 'price': '100'}
+2026-03-02 20:42:57,950 INFO done
+2026-03-02 20:44:54,221 INFO start monthly report
+2026-03-02 20:44:54,221 INFO target month=2026-01
+2026-03-02 20:44:54,224 INFO loaded sales_2026_01.csv: ok=3 err=3
+2026-03-02 20:44:54,224 INFO rows in month=3
+2026-03-02 20:44:54,224 INFO report written: output/report_2026-01.csv
+2026-03-02 20:44:54,224 WARNING errors=3 (show first 5)
+2026-03-02 20:44:54,224 WARNING sales_2026_01.csv:5 行目 -> 空の数値 / raw={'date': '2026-01-06', 'store': 'store_b', 'item': 'Orange', 'qty': '', 'price': '200'}
+2026-03-02 20:44:54,224 WARNING sales_2026_01.csv:6 行目 -> 空の数値 / raw={'date': '2026-01-07', 'store': 'store_a', 'item': 'Grape', 'qty': '2', 'price': ''}
+2026-03-02 20:44:54,224 WARNING sales_2026_01.csv:7 行目 -> store が空 / raw={'date': '2026-01-08', 'store': '', 'item': 'Apple', 'qty': '1', 'price': '100'}
+2026-03-02 20:44:54,224 INFO done
+2026-03-02 20:49:52,775 INFO start monthly report
+2026-03-02 20:49:52,776 INFO target month=2026-01
+2026-03-02 20:49:52,779 INFO loaded sales_2026_01.csv: ok=3 err=3
+2026-03-02 20:49:52,779 INFO rows in month=3
+2026-03-02 20:49:52,780 INFO report written: output/report_2026-01.csv
+2026-03-02 20:49:52,780 WARNING errors=3 (show first 5)
+2026-03-02 20:49:52,780 WARNING sales_2026_01.csv:5 行目 -> 空の数値 / raw={'date': '2026-01-06', 'store': 'store_b', 'item': 'Orange', 'qty': '', 'price': '200'}
+2026-03-02 20:49:52,780 WARNING sales_2026_01.csv:6 行目 -> 空の数値 / raw={'date': '2026-01-07', 'store': 'store_a', 'item': 'Grape', 'qty': '2', 'price': ''}
+2026-03-02 20:49:52,780 WARNING sales_2026_01.csv:7 行目 -> store が空 / raw={'date': '2026-01-08', 'store': '', 'item': 'Apple', 'qty': '1', 'price': '100'}
+2026-03-02 20:49:52,780 INFO done
+2026-03-02 20:50:07,083 INFO start monthly report
+2026-03-02 20:50:07,084 INFO target month=2026-01
+2026-03-02 20:50:07,086 INFO loaded sales_2026_01.csv: ok=3 err=3
+2026-03-02 20:50:07,086 INFO rows in month=3
+2026-03-02 20:50:07,087 INFO report written: output/report_2026-01.csv
+2026-03-02 20:50:07,087 WARNING errors=3 (show first 5)
+2026-03-02 20:50:07,087 WARNING sales_2026_01.csv:5 行目 -> 空の数値 / raw={'date': '2026-01-06', 'store': 'store_b', 'item': 'Orange', 'qty': '', 'price': '200'}
+2026-03-02 20:50:07,087 WARNING sales_2026_01.csv:6 行目 -> 空の数値 / raw={'date': '2026-01-07', 'store': 'store_a', 'item': 'Grape', 'qty': '2', 'price': ''}
+2026-03-02 20:50:07,087 WARNING sales_2026_01.csv:7 行目 -> store が空 / raw={'date': '2026-01-08', 'store': '', 'item': 'Apple', 'qty': '1', 'price': '100'}
+2026-03-02 20:50:07,087 INFO done
+2026-03-02 20:50:50,837 INFO start monthly report
+2026-03-02 20:50:50,838 INFO target month=2026-01
+2026-03-02 20:50:50,840 INFO loaded sales_2026_01.csv: ok=3 err=3
+2026-03-02 20:50:50,841 INFO rows in month=3
+2026-03-02 20:50:50,841 INFO report written: output/report_2026-01.csv
+2026-03-02 20:50:50,841 WARNING errors=3 (show first 5)
+2026-03-02 20:50:50,841 WARNING sales_2026_01.csv:5 行目 -> 空の数値 / raw={'date': '2026-01-06', 'store': 'store_b', 'item': 'Orange', 'qty': '', 'price': '200'}
+2026-03-02 20:50:50,841 WARNING sales_2026_01.csv:6 行目 -> 空の数値 / raw={'date': '2026-01-07', 'store': 'store_a', 'item': 'Grape', 'qty': '2', 'price': ''}
+2026-03-02 20:50:50,841 WARNING sales_2026_01.csv:7 行目 -> store が空 / raw={'date': '2026-01-08', 'store': '', 'item': 'Apple', 'qty': '1', 'price': '100'}
+2026-03-02 20:50:50,841 INFO done
+2026-03-02 20:51:07,847 INFO start monthly report
+2026-03-02 20:51:07,848 INFO target month=2026-01
+2026-03-02 20:51:07,851 INFO loaded sales_2026_01.csv: ok=3 err=3
+2026-03-02 20:51:07,851 INFO rows in month=3
+2026-03-02 20:51:07,852 INFO report written: output/report_2026-01.csv
+2026-03-02 20:51:07,852 WARNING errors=3 (show first 5)
+2026-03-02 20:51:07,852 WARNING sales_2026_01.csv:5 行目 -> 空の数値 / raw={'date': '2026-01-06', 'store': 'store_b', 'item': 'Orange', 'qty': '', 'price': '200'}
+2026-03-02 20:51:07,852 WARNING sales_2026_01.csv:6 行目 -> 空の数値 / raw={'date': '2026-01-07', 'store': 'store_a', 'item': 'Grape', 'qty': '2', 'price': ''}
+2026-03-02 20:51:07,852 WARNING sales_2026_01.csv:7 行目 -> store が空 / raw={'date': '2026-01-08', 'store': '', 'item': 'Apple', 'qty': '1', 'price': '100'}
+2026-03-02 20:51:07,852 INFO done
+2026-03-02 21:01:10,987 INFO start monthly report
+2026-03-02 21:01:10,988 INFO target month=2026-01
+2026-03-02 21:01:10,990 INFO loaded sales_2026_01.csv: ok=5 err=1
+2026-03-02 21:01:10,990 INFO rows in month=5
+2026-03-02 21:01:10,991 INFO report written: output/report_2026-01.csv
+2026-03-02 21:01:10,991 WARNING errors=1 (show first 5)
+2026-03-02 21:01:10,991 WARNING sales_2026_01.csv:7 行目 -> store が空 / raw={'date': '2026-01-08', 'store': '', 'item': 'Apple', 'qty': '1', 'price': '100'}
+2026-03-02 21:01:10,991 INFO done

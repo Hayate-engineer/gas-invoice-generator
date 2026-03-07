@@ -1,0 +1,4 @@
+input_dir: "input"
+output_dir: "output"
+month: "2026-01"
+slack_webhook_url: ""
